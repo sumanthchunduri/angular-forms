@@ -34,6 +34,13 @@ interface TemplateCourseForm {
           built-in validation, radio buttons, checkboxes, selects, update-on-blur,
           standalone controls, reset, and live form state.
         </p>
+        <div class="concept-list" aria-label="Template driven form concepts">
+          <span>ngForm</span>
+          <span>ngModel</span>
+          <span>ngModelGroup</span>
+          <span>Template validators</span>
+          <span>Standalone controls</span>
+        </div>
       </div>
 
       <form #courseForm="ngForm" (ngSubmit)="submit(courseForm)" novalidate>

@@ -24,6 +24,13 @@ import { delay, map, of } from 'rxjs';
           See typed controls, nested groups, form arrays, sync and async validators,
           cross-field validation, enable and disable, patching, resetting, and derived state.
         </p>
+        <div class="concept-list" aria-label="Reactive form concepts">
+          <span>Typed controls</span>
+          <span>FormGroup</span>
+          <span>FormArray</span>
+          <span>Async validators</span>
+          <span>valueChanges</span>
+        </div>
       </div>
 
       <form [formGroup]="profileForm" (ngSubmit)="submit()" novalidate>
